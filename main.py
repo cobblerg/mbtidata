@@ -8,7 +8,7 @@ st.title("🌍 국가별 MBTI 분포 시각화")
 st.markdown("CSV 파일을 업로드하면 국가별 MBTI 16유형의 비율을 시각화합니다.")
 
 # 파일 업로드
-uploaded_file = st.file_uploader("📁 CSV 파일 업로드", type=["csv"])
+uploaded_file = st.file_uploader("countriesMBTI_16types.csv", type=["csv"])
 
 if uploaded_file:
     df = pd.read_csv(uploaded_file)
